@@ -3,7 +3,7 @@
 
 package:
   name: r-modelsummary
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b3796ca598992e5c6bb3a6c0d6fc28ddacdfc09c78e3ef22d2f6cc6573012d7f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
